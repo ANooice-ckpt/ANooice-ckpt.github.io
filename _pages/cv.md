@@ -17,7 +17,7 @@ redirect_from:
   <li><strong>Bachelor of Engineering in Artificial Intelligence</strong>, Harbin Institute of Technology, 2019–2022</li>
 </ul>
 
-<h2>Honors and Awards</h2>
+<h2>Honors</h2>
 
 <ul>
   <li><strong>Selected for the Young Science and Technology Talent Cultivation Program (Doctoral Student Track)</strong>, China Association for Science and Technology (CAST), 2026</li>
