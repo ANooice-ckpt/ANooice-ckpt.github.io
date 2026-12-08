@@ -28,7 +28,7 @@ redirect_from:
 <ul>
   <li>Member, Joint Technical Committee 20, International Commission on Illumination (CIE)</li>
   <li>Lead, Architecture + Artificial Intelligence Research Group, Future League</li>
-  <li>Reviewer for <em>Building and Environment</em>, <em>Energy</em>, <em>Engineering Applications of Artificial Intelligence</em>, <em>Sustainable Cities and Society</em>, <em>Journal of Building Engineering</em>, <em>Renewable Energy</em>, <em>Cities</em>, <em>Journal of Medical Internet Research</em>, <em>JMIR mHealth and uHealth</em>, <em>JMIR Research Protocols</em>, <em>JMIR Cardio</em>, <em>JMIR Formative Research</em>, and <em>Journal of Environmental Psychology</em></li>
+  <li>Reviewer for <em>Building and Environment</em>, <em>Sustainable Cities and Society</em>, <em>Energy</em>, <em>Renewable Energy</em>, <em>Journal of Building Engineering</em>, <em>Cities</em>, <em>Journal of Environmental Psychology</em>, <em>Acta Psychologica</em>, <em>Engineering Applications of Artificial Intelligence</em>, <em>Measurement</em>, <em>Journal of Medical Internet Research</em>, <em>JMIR mHealth and uHealth</em>, <em>JMIR Cardio</em>, <em>JMIR Formative Research</em>, and <em>JMIR Research Protocols</em></li>
 </ul>
 
 <h2>Publications</h2>
