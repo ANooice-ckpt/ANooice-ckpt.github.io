@@ -11,7 +11,7 @@ redirect_from:
 
 <h1>Research</h1>
 
-<p class="intro">Environmental conditions and human activity jointly shape personal exposure histories.</p>
+<p class="intro">My research examines how environmental conditions and human activity jointly shape personal exposure histories.</p>
 
 <ol class="topics" aria-label="Research areas">
   <li>
