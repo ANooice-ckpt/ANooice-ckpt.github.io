@@ -8,7 +8,8 @@ date: 2025-04-15
 venue: "Energy and Buildings"
 paperurl: "https://doi.org/10.1016/j.enbuild.2025.115740"
 selected: true
-order: 2
+order: 3
+role: "First author"
 image: "/images/publications/smart-lighting-review.webp"
 image_alt: "Framework linking occupant needs, lighting indicators, sensing technologies, and control"
 summary: "A structural review linking occupant needs, human-centred lighting indicators, sensing technologies, and intelligent control strategies."

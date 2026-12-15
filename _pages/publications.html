@@ -1,51 +1,37 @@
 ---
-layout: archive
+layout: profile
 title: "Selected Publications"
 permalink: /publications/
-author_profile: true
+excerpt: "Selected journal articles by Yuxiao Wang, with links to each paper and the complete publication list."
 ---
 
-{% include base_path %}
-
-<p class="pub-page-intro">
-Selected work representing my current research trajectory. A complete publication list is available in the <a href="/cv/">CV</a>.
-</p>
+<div class="page-heading">
+  <h1>Selected publications</h1>
+  <a class="more" href="{{ '/cv/' | relative_url }}#publications">Full list in CV <span aria-hidden="true">→</span></a>
+</div>
 
 {% assign selected_pubs = site.publications | where: "selected", true | sort: "order" %}
-
-<div class="pub-grid">
-  {% for post in selected_pubs %}
-    {% assign target_url = post.paperurl | default: post.url %}
-    <a class="pub-card" href="{{ target_url }}" target="_blank" rel="noopener">
-      
-      {% if post.image %}
-      <div class="pub-card__media">
-        <img
-          src="{{ post.image | relative_url }}"
-          alt="{{ post.image_alt | default: post.title }}"
-          loading="lazy">
+{% for post in selected_pubs %}
+  {% assign paper_url = post.paperurl | default: post.url %}
+  <article class="paper">
+    <div class="metadata">
+      <time datetime="{{ post.date | date: '%Y' }}">{{ post.date | date: '%Y' }}</time>
+      <span>{{ post.venue | escape }}{% if post.status %} · {{ post.status | escape }}{% endif %}</span>
+      {% if post.role %}<span class="role">{{ post.role | escape }}</span>{% endif %}
+    </div>
+    <h2><a href="{{ paper_url | escape }}" target="_blank" rel="noopener">{{ post.title | escape }}</a></h2>
+    <p class="authors">{{ post.authors | escape | replace: 'Yuxiao Wang', '<strong>Yuxiao Wang</strong>' | replace: '*', '<sup>*</sup>' }}</p>
+    <div class="paper-tools">
+      <div class="paper-links">
+        <a class="out" href="{{ paper_url | escape }}" target="_blank" rel="noopener">{% if paper_url contains 'doi.org/' %}DOI<span class="doi-id">{{ paper_url | split: 'doi.org/' | last | escape }}</span>{% else %}View paper{% endif %}</a>
+        {% if post.image %}<a class="out" href="{{ post.image | relative_url }}" aria-label="Figure — {{ post.image_alt | default: post.title | escape }}" target="_blank" rel="noopener">Figure</a>{% endif %}
       </div>
+      {% if post.summary %}
+      <details>
+        <summary>Summary</summary>
+        <p>{{ post.summary | escape }}</p>
+      </details>
       {% endif %}
-
-      <div class="pub-card__body">
-        <div class="pub-card__meta">
-          {{ post.venue }}{% if post.status %} · {{ post.status }}{% endif %} · {{ post.date | date: "%Y" }}
-        </div>
-
-        <h2 class="pub-card__title">{{ post.title }}</h2>
-
-        {% if post.summary %}
-        <p class="pub-card__summary">{{ post.summary }}</p>
-        {% endif %}
-
-        <div class="pub-card__authors">
-          {{ post.authors }}
-        </div>
-
-        <div class="pub-card__link">
-          {{ post.link_label | default: "View paper →" }}
-        </div>
-      </div>
-    </a>
-  {% endfor %}
-</div>
+    </div>
+  </article>
+{% endfor %}

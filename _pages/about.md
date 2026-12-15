@@ -1,36 +1,48 @@
 ---
+layout: profile
 permalink: /
 title: "Research"
-author_profile: true
+browser_title: "Yuxiao Wang (王宇骁) | Tsinghua University"
+excerpt: "Yuxiao Wang (王宇骁) is a PhD candidate at Tsinghua University studying personal exposure histories, light, heat and human responses in the built environment."
 redirect_from:
   - "/about/"
   - "/about.html"
 ---
 
-<p class="research-lead">
-I study how environmental conditions and human activities jointly shape personal exposure histories, with a focus on their measurement, human responses, and population distributions.
-</p>
+<h1>Personal exposure histories</h1>
 
-<div class="research-grid">
+<p class="intro">I study how the built environment and daily activities shape our exposure to light and heat over time, and how these exposures relate to health, perception and behavior.</p>
 
-  <div class="research-item">
-    <h3>Exposure estimation</h3>
-    <p>Measuring and reconstructing the exposures individuals actually receive in everyday environments.</p>
-  </div>
+<ol class="topics" aria-label="Research questions">
+  <li>
+    <div>
+      <h2>Exposure estimation</h2>
+      <p>How accurately can we reconstruct light exposure at the eye from a person’s movements and the surrounding light field?</p>
+    </div>
+    {% include exposure-diagrams.html kind="history" %}
+  </li>
+  <li>
+    <div>
+      <h2>Exposure–response relationships</h2>
+      <p>At a given indoor temperature, how does recent weather influence how warm or cold people feel?</p>
+    </div>
+    {% include exposure-diagrams.html kind="response" %}
+  </li>
+  <li>
+    <div>
+      <h2>Exposure distributions</h2>
+      <p>How do urban form and daily travel shape differences in access to daylight and darkness across a city?</p>
+    </div>
+    {% include exposure-diagrams.html kind="distribution" %}
+  </li>
+</ol>
 
-  <div class="research-item">
-    <h3>Exposure–response relationships</h3>
-    <p>Understanding how exposure histories relate to health, perception, and behavior.</p>
-  </div>
-
-  <div class="research-item">
-    <h3>Exposure distributions</h3>
-    <p>Investigating how environmental conditions and human mobility shape population exposures and the benefits of interventions.</p>
-  </div>
-
-</div>
-
-<div class="research-methods">
-  <h3>Methods</h3>
-  <p>Wearable and environmental sensing · Spatiotemporal data fusion · Statistical and machine-learning modelling · Human-subject studies</p>
-</div>
+<section class="methods">
+  <h2>Methods</h2>
+  <ul>
+    <li>Wearable and environmental sensing</li>
+    <li>Spatiotemporal data fusion</li>
+    <li>Human-subject studies</li>
+    <li>Statistical and machine learning models</li>
+  </ul>
+</section>

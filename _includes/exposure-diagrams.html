@@ -1,0 +1,25 @@
+<!-- Conceptual diagrams, in the same order as the research questions. -->
+<svg class="diagram" viewBox="0 0 144 64" width="144" height="64" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+  {% case include.kind %}
+  {% when 'history' %}
+    <path class="guide" d="M2 56H142 M21 56V35 M49 56V8 M82 56V29 M112 56V15 M133 56V42"/>
+    <path d="M2 49L9 48L14 50L21 35L26 41L32 39L36 45L41 44L49 8L54 26L58 20L64 43L69 38L76 40L82 29L87 36L92 34L96 45L101 42L106 24L112 15L117 32L122 29L127 45L133 42L142 48"/>
+    <g class="samples">
+      <circle cx="21" cy="35" r="2.6"/><circle cx="49" cy="8" r="2.6"/><circle cx="82" cy="29" r="2.6"/><circle cx="112" cy="15" r="2.6"/><circle cx="133" cy="42" r="2.6"/>
+    </g>
+  {% when 'response' %}
+    <path class="guide" d="M2 56H142 M72 5V56" stroke-dasharray="2 4"/>
+    <path class="secondary" d="M2 53C49 51 66 46 83 35S111 13 142 10"/>
+    <path d="M2 48C34 47 43 35 58 23S96 6 142 5"/>
+    <path d="M72 16V41" stroke-dasharray="2 3" stroke-width="1"/>
+    <g class="samples">
+      <circle cx="72" cy="15" r="3"/><circle cx="72" cy="41" r="3"/>
+    </g>
+  {% when 'distribution' %}
+    <path class="guide" d="M2 56H142"/>
+    <path class="secondary" d="M2 56C21 56 21 20 43 20S65 56 97 56"/>
+    <path class="secondary" d="M48 56C74 56 77 26 101 26S120 56 142 56"/>
+    <path class="area" d="M15 56C54 56 50 7 72 7S92 56 129 56Z"/>
+    <path d="M15 56C54 56 50 7 72 7S92 56 129 56"/>
+  {% endcase %}
+</svg>

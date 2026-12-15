@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
-  <title id="title">AN Master — connected negative space</title>
-  <desc id="desc">Source-proportioned AN master mark. Traced from ANO.png, preserving the asymmetric stroke weights and upper-right bend. The diagonal cut retains narrow outer connections and a lower bridge. Pure outlined vector geometry.</desc>
-  <rect width="512" height="512" rx="112" fill="#202D38"/>
-  <path fill="#FFFFFF" fill-rule="nonzero" d="M 256 80 L 146.87891 269.00195 L 142.72266 276.20312 L 68 405.625 L 346.72656 405.625 L 322.18945 363.125 L 171.55078 363.125 L 211.66406 293.64453 L 350.48047 328.76562 L 394.85547 405.625 L 444 405.625 L 408.03125 343.32617 L 402.45117 333.66211 L 319.57031 190.10742 L 294.99805 232.66797 L 321.00781 277.7168 L 367.74023 289.54102 L 391.63477 330.92383 L 344.90039 319.09961 L 344.90039 319.10156 L 215.82227 286.44531 L 215.82227 286.44336 L 154.93945 271.04102 L 172.74219 240.20508 L 233.625 255.60938 L 295.50586 148.42578 L 256 80 z "/>
+  <title id="title">AN Lab — Obsidian Iris</title>
+  <desc id="desc">Source-proportioned AN master mark. Traced from ANO.png, preserving the asymmetric stroke weights and upper-right bend. The diagonal cut ends at the straight inner edge of the solid right stroke. A narrow lower bridge connects the two sides. Pure outlined vector geometry.</desc>
+  <rect width="512" height="512" rx="112" fill="#232333"/>
+  <path id="an" fill="#FFFFFF" fill-rule="nonzero" d="M 256 80 L 146.87891 269.00195 L 142.72266 276.20312 L 68 405.625 L 346.72656 405.625 L 322.18945 363.125 L 171.55078 363.125 L 211.66406 293.64453 L 350.48047 328.76562 L 394.85547 405.625 L 444 405.625 L 408.03125 343.32617 L 402.45117 333.66211 L 319.57031 190.10742 L 294.99805 232.66797 L 344.90039 319.10156 L 215.82227 286.44531 L 215.82227 286.44336 L 154.93945 271.04102 L 172.74219 240.20508 L 233.625 255.60938 L 295.50586 148.42578 L 256 80 z "/>
 </svg>
