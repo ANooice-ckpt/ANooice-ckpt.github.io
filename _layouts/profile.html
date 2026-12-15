@@ -8,16 +8,13 @@
     {% include seo.html %}
     {% include head/custom.html %}
     <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }} Feed" href="{{ '/feed.xml' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}?v=2">
   </head>
   <body id="top">
+    {% assign author = site.author %}
     <a class="skip" href="#main">Skip to content</a>
     <header class="wrap mast">
-      <a class="mark" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
-        <svg aria-hidden="true" viewBox="68 80 376 326" width="37" height="32">
-          <use href="{{ '/images/favicon.svg' | relative_url }}?v=10#an"></use>
-        </svg>
-      </a>
+      <a class="name" href="{{ '/' | relative_url }}">{{ site.title | escape }}{% if author.name contains '(' %} <span lang="zh-Hans">{{ author.name | split: '(' | last | remove: ')' | escape }}</span>{% endif %}</a>
       <nav aria-label="Main">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Research</a>
         {% for link in site.data.navigation.main %}
@@ -27,19 +24,17 @@
     </header>
 
     <div class="wrap columns">
-      {% assign author = site.author %}
       <aside class="profile" aria-label="Profile">
-        <img class="portrait" src="{{ author.avatar | prepend: '/images/' | relative_url }}" width="256" height="256" alt="{{ author.name | escape }}">
+        <img class="portrait" src="{{ author.avatar | prepend: '/images/' | relative_url }}" width="175" height="175" alt="{{ author.name | escape }}">
         <div class="identity">
-          <p class="name">{{ site.title | escape }} <span lang="zh-Hans">{% if author.name contains '(' %}{{ author.name | split: '(' | last | remove: ')' | escape }}{% endif %}</span></p>
           <p class="position">{{ author.bio | escape }}</p>
           <p class="affiliation">{{ author.employer | escape }}<span>{{ author.location | escape }}</span></p>
         </div>
         <div class="contacts">
-          <a href="mailto:{{ author.email | escape }}">Email</a>
           <a href="{{ author.googlescholar | escape }}" rel="me">Google Scholar</a>
           <a href="{{ author.orcid | escape }}" rel="me">ORCID</a>
           <a href="{{ author.researchgate | escape }}" rel="me">ResearchGate</a>
+          <a href="mailto:{{ author.email | escape }}">Email</a>
         </div>
       </aside>
 
@@ -50,7 +45,7 @@
 
     <footer class="wrap foot">
       <span>© {{ site.time | date: '%Y' }} {{ site.title | escape }}</span>
-      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      {% unless page.url == '/' %}<a href="#top">Back to top</a>{% endunless %}
     </footer>
     {% include analytics.html %}
   </body>

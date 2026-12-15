@@ -9,40 +9,31 @@ redirect_from:
   - "/about.html"
 ---
 
-<h1>Personal exposure histories</h1>
+<h1>Research</h1>
 
-<p class="intro">I study how the built environment and daily activities shape our exposure to light and heat over time, and how these exposures relate to health, perception and behavior.</p>
+<p class="intro">Environmental conditions and human activity jointly shape personal exposure histories.</p>
 
-<ol class="topics" aria-label="Research questions">
+<ol class="topics" aria-label="Research areas">
   <li>
-    <div>
-      <h2>Exposure estimation</h2>
-      <p>How accurately can we reconstruct light exposure at the eye from a person’s movements and the surrounding light field?</p>
-    </div>
-    {% include exposure-diagrams.html kind="history" %}
+    <h2>Exposure estimation</h2>
+    <p>Measurement and reconstruction of personal exposure to light and heat.</p>
   </li>
   <li>
-    <div>
-      <h2>Exposure–response relationships</h2>
-      <p>At a given indoor temperature, how does recent weather influence how warm or cold people feel?</p>
-    </div>
-    {% include exposure-diagrams.html kind="response" %}
+    <h2>Exposure–response relationships</h2>
+    <p>Associations between exposure histories and health, perception and behavior.</p>
   </li>
   <li>
-    <div>
-      <h2>Exposure distributions</h2>
-      <p>How do urban form and daily travel shape differences in access to daylight and darkness across a city?</p>
-    </div>
-    {% include exposure-diagrams.html kind="distribution" %}
+    <h2>Exposure distributions</h2>
+    <p>Spatial variation in exposure and disparities between population groups.</p>
   </li>
 </ol>
 
 <section class="methods">
   <h2>Methods</h2>
   <ul>
-    <li>Wearable and environmental sensing</li>
-    <li>Spatiotemporal data fusion</li>
+    <li>Wearable sensing</li>
+    <li>Spatiotemporal modeling</li>
     <li>Human-subject studies</li>
-    <li>Statistical and machine learning models</li>
+    <li>Machine learning</li>
   </ul>
 </section>
