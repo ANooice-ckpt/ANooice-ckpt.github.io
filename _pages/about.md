@@ -3,7 +3,7 @@ layout: profile
 permalink: /
 title: "Research"
 browser_title: "Yuxiao Wang (王宇骁) | Tsinghua University"
-excerpt: "Yuxiao Wang (王宇骁) is a PhD candidate at Tsinghua University studying personal exposure histories, light, heat and human responses in the built environment."
+excerpt: "Yuxiao Wang (王宇骁) is a PhD candidate at Tsinghua University studying personal exposure histories in relation to light, thermal conditions, sound and air quality."
 redirect_from:
   - "/about/"
   - "/about.html"
@@ -16,7 +16,7 @@ redirect_from:
 <ol class="topics" aria-label="Research areas">
   <li>
     <h2>Exposure estimation</h2>
-    <p>Measurement and reconstruction of personal exposure to light and heat.</p>
+    <p>Measurement and reconstruction of personal exposure histories.</p>
   </li>
   <li>
     <h2>Exposure–response relationships</h2>
@@ -27,6 +27,16 @@ redirect_from:
     <p>Spatial variation in exposure and disparities between population groups.</p>
   </li>
 </ol>
+
+<section class="factors">
+  <h2>Environmental factors</h2>
+  <ul>
+    <li>Light</li>
+    <li>Thermal conditions</li>
+    <li>Sound</li>
+    <li>Air quality</li>
+  </ul>
+</section>
 
 <section class="methods">
   <h2>Methods</h2>

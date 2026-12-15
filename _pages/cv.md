@@ -52,14 +52,7 @@ redirect_from:
     <li><span>Lead</span><div>Architecture + Artificial Intelligence Research Group, Future League</div></li>
     <li>
       <span>Reviewer</span>
-      <details>
-        <summary>{{ page.journals | size }} journals</summary>
-        <ul class="journals">
-          {% for journal in page.journals %}
-            <li>{{ journal | escape }}</li>
-          {% endfor %}
-        </ul>
-      </details>
+      <div class="journals">{{ page.journals | join: ', ' | escape }}</div>
     </li>
   </ul>
 </section>
