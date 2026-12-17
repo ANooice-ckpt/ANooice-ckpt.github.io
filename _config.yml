@@ -6,6 +6,7 @@ url: "https://lehue.cn"
 baseurl: ""
 repository: "anooice-ckpt/anooice-ckpt.github.io"
 timezone: Asia/Shanghai
+theme: null
 description: "Research on personal environmental exposure histories, human-centred building science, and computational methods for health-oriented design."
 og_description: "Research on personal environmental exposure histories and health-oriented built-environment design."
 social:
