@@ -22,6 +22,14 @@ journals:
   - "JMIR Research Protocols"
 redirect_from:
   - /resume
+  - /cv-json/
+  - /resume-json
+  - /publication/2022-facade
+  - /publication/2025-BS
+  - /publication/2025-Green
+  - /publication/2025-MOO
+  - /publication/2025-caadria-1
+  - /publication/2025-caadria-2
 ---
 
 <div class="page-heading">
