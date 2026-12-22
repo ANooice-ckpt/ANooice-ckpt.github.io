@@ -5,6 +5,7 @@ permalink: /cv/
 excerpt: "Yuxiao Wang’s education, honors, academic service and complete publication list, organized by authorship role."
 journals:
   - "Building and Environment"
+  - "Energy and Buildings"
   - "Sustainable Cities and Society"
   - "Energy"
   - "Renewable Energy"
@@ -16,6 +17,7 @@ journals:
   - "Applied Soft Computing"
   - "Measurement"
   - "Journal of Medical Internet Research"
+  - "JMIR Aging"
   - "JMIR mHealth and uHealth"
   - "JMIR Cardio"
   - "JMIR Formative Research"
