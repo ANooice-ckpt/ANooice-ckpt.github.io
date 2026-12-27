@@ -10,6 +10,7 @@ journals:
   - "Energy"
   - "Renewable Energy"
   - "Journal of Building Engineering"
+  - "Journal of Asian Architecture and Building Engineering"
   - "Cities"
   - "Journal of Environmental Psychology"
   - "Acta Psychologica"
